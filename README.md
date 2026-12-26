@@ -29,7 +29,7 @@
 
 I'm an Artificial Intelligence & Data Science undergraduate who likes understanding how things work under the hood — and then using that understanding to build software that solves a real problem.
 
-- **What I build** — AI-powered applications, full-stack web platforms, and automation systems.
+- **What I build** — applications, full-stack web platforms, and automation systems.
 - **What I'm learning** — machine learning fundamentals, LLM-based application design, backend architecture, and data structures & algorithms.
 - **What I'm exploring** — intelligent agents, computer vision, and workflow automation.
 - **Where I'm headed** — AI/ML engineering: taking intelligent systems from prototype to a reliable product.
