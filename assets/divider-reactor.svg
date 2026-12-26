@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 28" width="480" height="28" role="img" aria-label="Stark arc reactor divider">
+  <defs>
+    <linearGradient id="fadeL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00D9FF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#00D9FF" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="fadeR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00D9FF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#00D9FF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="core" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#E1FCFF"/>
+      <stop offset="0.55" stop-color="#00D9FF"/>
+      <stop offset="1" stop-color="#0088A8"/>
+    </radialGradient>
+  </defs>
+
+  <!-- hairlines -->
+  <rect x="8" y="13.4" width="196" height="1.2" fill="url(#fadeL)"/>
+  <rect x="276" y="13.4" width="196" height="1.2" fill="url(#fadeR)"/>
+
+  <!-- red calibration tick (iron red) -->
+  <rect x="196" y="9" width="3" height="10" fill="#C62828"/>
+  <rect x="281" y="9" width="3" height="10" fill="#D6A84B"/>
+
+  <!-- arc reactor -->
+  <circle cx="240" cy="14" r="11.5" fill="none" stroke="#00D9FF" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="240" cy="14" r="8.5" fill="none" stroke="#00D9FF" stroke-width="1.6"/>
+  <circle cx="240" cy="14" r="4.6" fill="url(#core)"/>
+  <g stroke="#00D9FF" stroke-width="1.4" stroke-linecap="round">
+    <line x1="240" y1="1.5" x2="240" y2="4"/>
+    <line x1="240" y1="24" x2="240" y2="26.5"/>
+    <line x1="227.5" y1="14" x2="230" y2="14"/>
+    <line x1="250" y1="14" x2="252.5" y2="14"/>
+    <line x1="231.2" y1="5.2" x2="233" y2="7"/>
+    <line x1="247" y1="21" x2="248.8" y2="22.8"/>
+    <line x1="248.8" y1="5.2" x2="247" y2="7"/>
+    <line x1="233" y1="21" x2="231.2" y2="22.8"/>
+  </g>
+</svg>
