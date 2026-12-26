@@ -28,14 +28,12 @@ I'm an Artificial Intelligence & Data Science undergraduate who likes understand
 
 ## Tech Stack
 
-| Layer | Technologies |
-| :--- | :--- |
-| **Languages** | `Python` `TypeScript` `JavaScript` `SQL` |
-| **AI & Machine Learning** | `MediaPipe` `Human (TensorFlow.js)` `OpenAI API` `Computer Vision` |
-| **Backend** | `Node.js` `Express` `Flask` `Socket.IO` `JWT` `Zod` |
-| **Frontend** | `React` `Vite` `Tailwind CSS` `Zustand` `GSAP` `HTML` `CSS` |
-| **Data** | `MongoDB` `Dexie (IndexedDB)` `SQLite` |
-| **Automation & Tools** | `n8n` `Git` `GitHub` `Postman` `Sentry` `Vercel` |
+- **Languages** — `Python` `TypeScript` `JavaScript` `SQL`
+- **AI & Machine Learning** — `MediaPipe` `Human (TensorFlow.js)` `OpenAI API` `Computer Vision`
+- **Backend** — `Node.js` `Express` `Flask` `Socket.IO` `JWT` `Zod`
+- **Frontend** — `React` `Vite` `Tailwind CSS` `Zustand` `GSAP` `HTML` `CSS`
+- **Data** — `MongoDB` `Dexie (IndexedDB)` `SQLite`
+- **Automation & Tools** — `n8n` `Git` `GitHub` `Postman` `Sentry` `Vercel`
 
 ## Featured Projects
 
