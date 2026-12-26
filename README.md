@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>AI & Data Science Undergraduate · Developer · Builder</strong>
+  <strong>AI & Data Science Undergraduate</strong>
 </p>
 
 <p align="center">
